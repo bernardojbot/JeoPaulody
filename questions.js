@@ -7,7 +7,7 @@ const CATEGORIES = [
     { q: "Este objeto culinário ficou celebre por ter sido usado como rolo de cabelo pelo João Pedro.",  a: "O que é uma batedeira?" },
     { q: "Este evento histórico desalojou a família Paulo Jorge em 1983.",  a: "O que foram as cheias de Torres Vedras?" },
     { q: "Neste bonito dia de verão, nasceu o segundo neto da família.", a: "O que é 7 de agosto de 2000?" },
-    { q: "Neste dia de 1973, celebramos o aniversário de casamento da Manuela e do Jorge.",  a: "O que é 30 de novembro?" },
+    { q: "Neste dia de 1973, celebramos o aniversário de casamento da Manuela e do Jorge.",  a: "O que é 24 de novembro?" },
     { q: "Neste dia, o Bernardo e a Catarina mudaram-se para a Dinamarca.",  a: "O que é 3 de maio de 2024?" } ]},
   { name: "Lugares", clues: [
     { q: "Estas ilhas paradisíacas no Oceano Índico receberam a Lua-de-mel dos queridos.",  a: "O que são as Seychelles?" },
