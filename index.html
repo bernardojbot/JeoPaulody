@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>JeoPaulody!</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bitter:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="intro" class="screen active">
+  <h1 class="logo">JeoPaulody!</h1>
+  <p class="sub">Edição de Natal</p>
+  <button id="start">▶ Começar</button>
+</section>
+
+<section id="setup" class="screen">
+  <h2>Jogadores</h2>
+  <form id="addForm"><input id="name" placeholder="Nome do jogador" maxlength="20" autocomplete="off"><button>Adicionar</button></form>
+  <ul id="plist"></ul>
+  <button id="go" disabled>Iniciar jogo</button>
+</section>
+
+<section id="board" class="screen">
+  <div id="scores"></div>
+  <div id="grid"></div>
+  <button id="reset" class="small">↺ Reiniciar tudo</button>
+</section>
+
+<section id="card" class="screen">
+  <div id="cardCat"></div>
+  <div id="cardVal"></div>
+  <div id="clue"></div>
+  <div id="answer" hidden></div>
+  <div id="chooser"></div>
+  <div class="actions">
+    <button id="wrong" class="bad">✗ Erro</button>
+    <button id="reveal">Revelar resposta</button>
+    <button id="right" class="good">✓ Acerto</button>
+    <button id="back">Voltar ao quadro</button>
+  </div>
+</section>
+
+<script src="questions.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
